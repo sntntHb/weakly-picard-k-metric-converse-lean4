@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only%20(zero%20external)-brightgreen)](#verification)
+[![unsolved-science PR #4937](https://img.shields.io/badge/unsolved--science-PR%20%234937-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4937)
 
 A complete, standalone Lean 4 (`v4.36.0`, `Init`-only) resolution of **Open question 2A** (p. 18, Bessaga converse in $K$-metric spaces) and **Open question 2B** (p. 19, Weakly Picard converse in $K$-metric spaces) from Ioan A. Rus, Adrian Petrușel, and Marcel Adrian Șerban, *"Weakly Picard operators: equivalent definitions, applications and open problems"*, *Fixed Point Theory*, Vol. 7, No. 1 (2006), pp. 3–22, Section 11.
 

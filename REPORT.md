@@ -18,7 +18,7 @@
 > (i) $A : (X, d) \to (X, d)$ is orbitally continuous
 > (ii) there exists a linear positive operator $S : K \to K$, with $S^n \to 0$, as $n \to \infty$ such that $d(A^2(x), A(x)) \leq S \cdot d(A(x), x)$, for each $x \in X$.
 
-*(Note: Open question 2D on compact $K$-metric spaces is explicitly excluded and untouched by this work.)*
+(Note: Open question 2D on compact $K$-metric spaces is explicitly excluded and untouched by this work.)
 
 ---
 
