@@ -1,0 +1,16 @@
+{
+  "title": "Complete Resolution of Open Questions 2A and 2B from Rus–Petrușel–Șerban (2006)",
+  "description": "A complete, standalone Lean 4 (v4.36.0, Init-only) resolution of Open question 2A (p. 18, Bessaga converse in $K$-metric spaces) and Open question 2B (p. 19, Weakly Picard converse in $K$-metric spaces) from Ioan A. Rus, Adrian Petrușel, and Marcel Adrian Șerban, \"Weakly Picard operators: equivalent definitions, applications and open problems\", Fixed Point Theory, Vol. 7, No. 1 (2006), pp. 3–22, Section 11.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
