@@ -1,5 +1,7 @@
 # Complete Resolution of Open Questions 2A and 2B from Rus–Petrușel–Șerban (2006)
 
+[![Verify Lean 4](https://github.com/sntntHb/weakly-picard-k-metric-converse-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/weakly-picard-k-metric-converse-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25264806.svg)](https://doi.org/10.5281/zenodo.25264806)
+
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only%20(zero%20external)-brightgreen)](#verification)
 [![unsolved-science PR #4937](https://img.shields.io/badge/unsolved--science-PR%20%234937-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4937)
